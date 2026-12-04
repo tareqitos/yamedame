@@ -580,6 +580,16 @@
         "image": null
     },
     {
+        "name": "JLPT Read",
+        "description": "JLPT N5–N1 graded Japanese reading with optional furigana, audio, tap-to-lookup vocabulary, and free kanji/kana stroke and worksheet tools.",
+        "link": "https://jlptread.com/",
+        "category": "Reading",
+        "platform": null,
+        "slug": "reading",
+        "path": "reading",
+        "image": null
+    },
+    {
         "name": "Manabi Reader",
         "description": "A solid app for reading sentences, read ebooks and listen to audios.",
         "link": "https://reader.manabi.io/",
